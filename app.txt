@@ -2,5 +2,5 @@ Version initiale de l'application.
 
 Ajout de la fonctionnalité 1. 
 
+ligne modifiee par A et B
 
-Ligne modifiée par A.
